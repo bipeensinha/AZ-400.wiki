@@ -4,4 +4,4 @@ Prohect duration is 4 month.
 App depoloyed on azure .
 
 
-This app automates the process
+This app automates the process.
